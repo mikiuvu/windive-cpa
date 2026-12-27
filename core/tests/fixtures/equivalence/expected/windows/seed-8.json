@@ -1,0 +1,1841 @@
+{
+ "platform": "windows",
+ "seed": 8,
+ "steps": [
+  {
+   "action": {
+    "kind": "move",
+    "x": 638,
+    "y": 123
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      39,
+      7
+     ]
+    },
+    {
+     "move_to": [
+      123,
+      23
+     ]
+    },
+    {
+     "move_to": [
+      217,
+      42
+     ]
+    },
+    {
+     "move_to": [
+      305,
+      58
+     ]
+    },
+    {
+     "move_to": [
+      382,
+      73
+     ]
+    },
+    {
+     "move_to": [
+      444,
+      86
+     ]
+    },
+    {
+     "move_to": [
+      494,
+      95
+     ]
+    },
+    {
+     "move_to": [
+      532,
+      102
+     ]
+    },
+    {
+     "move_to": [
+      562,
+      108
+     ]
+    },
+    {
+     "move_to": [
+      583,
+      112
+     ]
+    },
+    {
+     "move_to": [
+      600,
+      115
+     ]
+    },
+    {
+     "move_to": [
+      612,
+      118
+     ]
+    },
+    {
+     "move_to": [
+      620,
+      119
+     ]
+    },
+    {
+     "move_to": [
+      627,
+      121
+     ]
+    },
+    {
+     "move_to": [
+      631,
+      121
+     ]
+    },
+    {
+     "move_to": [
+      635,
+      122
+     ]
+    },
+    {
+     "move_to": [
+      637,
+      122
+     ]
+    },
+    {
+     "move_to": [
+      638,
+      123
+     ]
+    }
+   ],
+   "i": 0,
+   "pointer": [
+    638,
+    123
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "a"
+      ]
+     ]
+    },
+    "kind": "key",
+    "names": [
+     "a"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "a",
+     "mods": []
+    },
+    {
+     "down": false,
+     "key": "a"
+    }
+   ],
+   "i": 1,
+   "pointer": [
+    638,
+    123
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 682,
+    "y": 122
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      663,
+      122
+     ]
+    },
+    {
+     "move_to": [
+      677,
+      122
+     ]
+    },
+    {
+     "move_to": [
+      681,
+      122
+     ]
+    },
+    {
+     "move_to": [
+      682,
+      122
+     ]
+    }
+   ],
+   "i": 2,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "kind": "wait",
+    "seconds": 0
+   },
+   "error": null,
+   "events": [
+    {
+     "sleep_ms": 0
+    }
+   ],
+   "i": 3,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "shift"
+      ]
+     ]
+    },
+    "kind": "hold",
+    "names": [
+     "shift"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "shift",
+     "mods": []
+    }
+   ],
+   "i": 4,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "button": "left",
+    "kind": "drag"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      682,
+      122
+     ],
+     "button": "left",
+     "down": true
+    }
+   ],
+   "i": 5,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "kind": "release"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      682,
+      122
+     ],
+     "button": "left",
+     "down": false
+    },
+    {
+     "down": false,
+     "key": "shift"
+    }
+   ],
+   "i": 6,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "button": "middle",
+    "kind": "click"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      682,
+      122
+     ],
+     "button": "middle",
+     "down": true
+    },
+    {
+     "at": [
+      682,
+      122
+     ],
+     "button": "middle",
+     "down": false
+    }
+   ],
+   "i": 7,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "button": "left",
+    "kind": "click"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      682,
+      122
+     ],
+     "button": "left",
+     "down": true
+    },
+    {
+     "at": [
+      682,
+      122
+     ],
+     "button": "left",
+     "down": false
+    }
+   ],
+   "i": 8,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "enter"
+      ]
+     ]
+    },
+    "kind": "key",
+    "names": [
+     "enter"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "enter",
+     "mods": []
+    },
+    {
+     "down": false,
+     "key": "enter"
+    }
+   ],
+   "i": 9,
+   "pointer": [
+    682,
+    122
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 375,
+    "y": 480
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      658,
+      149
+     ]
+    },
+    {
+     "move_to": [
+      610,
+      205
+     ]
+    },
+    {
+     "move_to": [
+      559,
+      264
+     ]
+    },
+    {
+     "move_to": [
+      514,
+      317
+     ]
+    },
+    {
+     "move_to": [
+      476,
+      361
+     ]
+    },
+    {
+     "move_to": [
+      448,
+      395
+     ]
+    },
+    {
+     "move_to": [
+      426,
+      420
+     ]
+    },
+    {
+     "move_to": [
+      410,
+      439
+     ]
+    },
+    {
+     "move_to": [
+      399,
+      452
+     ]
+    },
+    {
+     "move_to": [
+      390,
+      461
+     ]
+    },
+    {
+     "move_to": [
+      385,
+      468
+     ]
+    },
+    {
+     "move_to": [
+      381,
+      472
+     ]
+    },
+    {
+     "move_to": [
+      378,
+      476
+     ]
+    },
+    {
+     "move_to": [
+      376,
+      478
+     ]
+    },
+    {
+     "move_to": [
+      375,
+      479
+     ]
+    },
+    {
+     "move_to": [
+      375,
+      480
+     ]
+    }
+   ],
+   "i": 10,
+   "pointer": [
+    375,
+    480
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "shift",
+       "a"
+      ]
+     ]
+    },
+    "kind": "key",
+    "names": [
+     "a"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "shift",
+     "mods": []
+    },
+    {
+     "down": true,
+     "key": "a",
+     "mods": [
+      "shift"
+     ]
+    },
+    {
+     "down": false,
+     "key": "a"
+    },
+    {
+     "down": false,
+     "key": "shift"
+    }
+   ],
+   "i": 11,
+   "pointer": [
+    375,
+    480
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 932,
+    "y": 642
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      412,
+      491
+     ]
+    },
+    {
+     "move_to": [
+      489,
+      513
+     ]
+    },
+    {
+     "move_to": [
+      575,
+      538
+     ]
+    },
+    {
+     "move_to": [
+      654,
+      561
+     ]
+    },
+    {
+     "move_to": [
+      721,
+      581
+     ]
+    },
+    {
+     "move_to": [
+      775,
+      596
+     ]
+    },
+    {
+     "move_to": [
+      818,
+      609
+     ]
+    },
+    {
+     "move_to": [
+      850,
+      618
+     ]
+    },
+    {
+     "move_to": [
+      874,
+      625
+     ]
+    },
+    {
+     "move_to": [
+      891,
+      630
+     ]
+    },
+    {
+     "move_to": [
+      904,
+      634
+     ]
+    },
+    {
+     "move_to": [
+      913,
+      636
+     ]
+    },
+    {
+     "move_to": [
+      920,
+      638
+     ]
+    },
+    {
+     "move_to": [
+      925,
+      640
+     ]
+    },
+    {
+     "move_to": [
+      928,
+      641
+     ]
+    },
+    {
+     "move_to": [
+      930,
+      641
+     ]
+    },
+    {
+     "move_to": [
+      932,
+      642
+     ]
+    }
+   ],
+   "i": 12,
+   "pointer": [
+    932,
+    642
+   ]
+  },
+  {
+   "action": {
+    "dx": -320,
+    "dy": 320,
+    "kind": "scroll"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      932,
+      642
+     ],
+     "wheel": [
+      -384,
+      384
+     ]
+    }
+   ],
+   "i": 13,
+   "pointer": [
+    932,
+    642
+   ]
+  },
+  {
+   "action": {
+    "kind": "text",
+    "text": "line one"
+   },
+   "error": null,
+   "events": [
+    {
+     "text": "line one"
+    }
+   ],
+   "i": 14,
+   "pointer": [
+    932,
+    642
+   ]
+  },
+  {
+   "action": {
+    "dx": -280,
+    "dy": 520,
+    "kind": "scroll"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      932,
+      642
+     ],
+     "wheel": [
+      -336,
+      624
+     ]
+    }
+   ],
+   "i": 15,
+   "pointer": [
+    932,
+    642
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 49,
+    "y": 370
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      888,
+      628
+     ]
+    },
+    {
+     "move_to": [
+      792,
+      599
+     ]
+    },
+    {
+     "move_to": [
+      678,
+      564
+     ]
+    },
+    {
+     "move_to": [
+      566,
+      529
+     ]
+    },
+    {
+     "move_to": [
+      465,
+      498
+     ]
+    },
+    {
+     "move_to": [
+      377,
+      471
+     ]
+    },
+    {
+     "move_to": [
+      304,
+      448
+     ]
+    },
+    {
+     "move_to": [
+      246,
+      430
+     ]
+    },
+    {
+     "move_to": [
+      198,
+      416
+     ]
+    },
+    {
+     "move_to": [
+      162,
+      404
+     ]
+    },
+    {
+     "move_to": [
+      132,
+      395
+     ]
+    },
+    {
+     "move_to": [
+      110,
+      388
+     ]
+    },
+    {
+     "move_to": [
+      93,
+      383
+     ]
+    },
+    {
+     "move_to": [
+      81,
+      379
+     ]
+    },
+    {
+     "move_to": [
+      71,
+      376
+     ]
+    },
+    {
+     "move_to": [
+      63,
+      374
+     ]
+    },
+    {
+     "move_to": [
+      58,
+      372
+     ]
+    },
+    {
+     "move_to": [
+      54,
+      371
+     ]
+    },
+    {
+     "move_to": [
+      51,
+      370
+     ]
+    },
+    {
+     "move_to": [
+      49,
+      370
+     ]
+    }
+   ],
+   "i": 16,
+   "pointer": [
+    49,
+    370
+   ]
+  },
+  {
+   "action": {
+    "kind": "release"
+   },
+   "error": null,
+   "events": [],
+   "i": 17,
+   "pointer": [
+    49,
+    370
+   ]
+  },
+  {
+   "action": {
+    "dx": 320,
+    "dy": 160,
+    "kind": "scroll"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      49,
+      370
+     ],
+     "wheel": [
+      384,
+      192
+     ]
+    }
+   ],
+   "i": 18,
+   "pointer": [
+    49,
+    370
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 403,
+    "y": 408
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      83,
+      373
+     ]
+    },
+    {
+     "move_to": [
+      147,
+      380
+     ]
+    },
+    {
+     "move_to": [
+      212,
+      387
+     ]
+    },
+    {
+     "move_to": [
+      266,
+      393
+     ]
+    },
+    {
+     "move_to": [
+      308,
+      398
+     ]
+    },
+    {
+     "move_to": [
+      339,
+      401
+     ]
+    },
+    {
+     "move_to": [
+      361,
+      403
+     ]
+    },
+    {
+     "move_to": [
+      376,
+      405
+     ]
+    },
+    {
+     "move_to": [
+      386,
+      406
+     ]
+    },
+    {
+     "move_to": [
+      392,
+      407
+     ]
+    },
+    {
+     "move_to": [
+      397,
+      407
+     ]
+    },
+    {
+     "move_to": [
+      400,
+      407
+     ]
+    },
+    {
+     "move_to": [
+      402,
+      408
+     ]
+    },
+    {
+     "move_to": [
+      403,
+      408
+     ]
+    }
+   ],
+   "i": 19,
+   "pointer": [
+    403,
+    408
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "insert"
+      ]
+     ]
+    },
+    "kind": "key",
+    "names": [
+     "help"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "insert",
+     "mods": []
+    },
+    {
+     "down": false,
+     "key": "insert"
+    }
+   ],
+   "i": 20,
+   "pointer": [
+    403,
+    408
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "7"
+      ]
+     ]
+    },
+    "kind": "key",
+    "names": [
+     "7"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "7",
+     "mods": []
+    },
+    {
+     "down": false,
+     "key": "7"
+    }
+   ],
+   "i": 21,
+   "pointer": [
+    403,
+    408
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "shift"
+      ]
+     ]
+    },
+    "kind": "hold",
+    "names": [
+     "shift"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "shift",
+     "mods": []
+    }
+   ],
+   "i": 22,
+   "pointer": [
+    403,
+    408
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 604,
+    "y": 399
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      433,
+      406
+     ]
+    },
+    {
+     "move_to": [
+      483,
+      404
+     ]
+    },
+    {
+     "move_to": [
+      526,
+      402
+     ]
+    },
+    {
+     "move_to": [
+      556,
+      401
+     ]
+    },
+    {
+     "move_to": [
+      576,
+      400
+     ]
+    },
+    {
+     "move_to": [
+      588,
+      399
+     ]
+    },
+    {
+     "move_to": [
+      596,
+      399
+     ]
+    },
+    {
+     "move_to": [
+      600,
+      399
+     ]
+    },
+    {
+     "move_to": [
+      602,
+      399
+     ]
+    },
+    {
+     "move_to": [
+      603,
+      399
+     ]
+    },
+    {
+     "move_to": [
+      604,
+      399
+     ]
+    }
+   ],
+   "i": 23,
+   "pointer": [
+    604,
+    399
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 492,
+    "y": 290
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      583,
+      378
+     ]
+    },
+    {
+     "move_to": [
+      551,
+      347
+     ]
+    },
+    {
+     "move_to": [
+      527,
+      324
+     ]
+    },
+    {
+     "move_to": [
+      511,
+      308
+     ]
+    },
+    {
+     "move_to": [
+      502,
+      300
+     ]
+    },
+    {
+     "move_to": [
+      496,
+      294
+     ]
+    },
+    {
+     "move_to": [
+      494,
+      292
+     ]
+    },
+    {
+     "move_to": [
+      492,
+      290
+     ]
+    },
+    {
+     "move_to": [
+      492,
+      290
+     ]
+    }
+   ],
+   "i": 24,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "button": "right",
+    "kind": "drag"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      492,
+      290
+     ],
+     "button": "right",
+     "down": true
+    }
+   ],
+   "i": 25,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "kind": "release"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      492,
+      290
+     ],
+     "button": "right",
+     "down": false
+    },
+    {
+     "down": false,
+     "key": "shift"
+    }
+   ],
+   "i": 26,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "kind": "wait",
+    "seconds": 0.015
+   },
+   "error": null,
+   "events": [
+    {
+     "sleep_ms": 15
+    }
+   ],
+   "i": 27,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "button": "left",
+    "kind": "drag"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      492,
+      290
+     ],
+     "button": "left",
+     "down": true
+    }
+   ],
+   "i": 28,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "kind": "release"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      492,
+      290
+     ],
+     "button": "left",
+     "down": false
+    }
+   ],
+   "i": 29,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "dx": 360,
+    "dy": -440,
+    "kind": "scroll"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      492,
+      290
+     ],
+     "wheel": [
+      432,
+      -528
+     ]
+    }
+   ],
+   "i": 30,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "button": "left",
+    "kind": "click"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      492,
+      290
+     ],
+     "button": "left",
+     "down": true
+    },
+    {
+     "at": [
+      492,
+      290
+     ],
+     "button": "left",
+     "down": false
+    }
+   ],
+   "i": 31,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "ctrl",
+       "c"
+      ]
+     ]
+    },
+    "kind": "key",
+    "names": [
+     "c"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "ctrl",
+     "mods": []
+    },
+    {
+     "down": true,
+     "key": "c",
+     "mods": [
+      "ctrl"
+     ]
+    },
+    {
+     "down": false,
+     "key": "c"
+    },
+    {
+     "down": false,
+     "key": "ctrl"
+    }
+   ],
+   "i": 32,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "dx": -560,
+    "dy": -80,
+    "kind": "scroll"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      492,
+      290
+     ],
+     "wheel": [
+      -672,
+      -96
+     ]
+    }
+   ],
+   "i": 33,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "kind": "text",
+    "text": "hello"
+   },
+   "error": null,
+   "events": [
+    {
+     "text": "hello"
+    }
+   ],
+   "i": 34,
+   "pointer": [
+    492,
+    290
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 104,
+    "y": 606
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      463,
+      313
+     ]
+    },
+    {
+     "move_to": [
+      404,
+      361
+     ]
+    },
+    {
+     "move_to": [
+      341,
+      412
+     ]
+    },
+    {
+     "move_to": [
+      284,
+      458
+     ]
+    },
+    {
+     "move_to": [
+      237,
+      497
+     ]
+    },
+    {
+     "move_to": [
+      200,
+      527
+     ]
+    },
+    {
+     "move_to": [
+      173,
+      549
+     ]
+    },
+    {
+     "move_to": [
+      152,
+      566
+     ]
+    },
+    {
+     "move_to": [
+      137,
+      578
+     ]
+    },
+    {
+     "move_to": [
+      126,
+      587
+     ]
+    },
+    {
+     "move_to": [
+      118,
+      594
+     ]
+    },
+    {
+     "move_to": [
+      113,
+      598
+     ]
+    },
+    {
+     "move_to": [
+      109,
+      601
+     ]
+    },
+    {
+     "move_to": [
+      106,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      105,
+      605
+     ]
+    },
+    {
+     "move_to": [
+      104,
+      606
+     ]
+    }
+   ],
+   "i": 35,
+   "pointer": [
+    104,
+    606
+   ]
+  },
+  {
+   "action": {
+    "dx": -480,
+    "dy": 440,
+    "kind": "scroll"
+   },
+   "error": null,
+   "events": [
+    {
+     "at": [
+      104,
+      606
+     ],
+     "wheel": [
+      -576,
+      528
+     ]
+    }
+   ],
+   "i": 36,
+   "pointer": [
+    104,
+    606
+   ]
+  },
+  {
+   "action": {
+    "kind": "move",
+    "x": 1006,
+    "y": 603
+   },
+   "error": null,
+   "events": [
+    {
+     "move_to": [
+      149,
+      606
+     ]
+    },
+    {
+     "move_to": [
+      248,
+      605
+     ]
+    },
+    {
+     "move_to": [
+      365,
+      605
+     ]
+    },
+    {
+     "move_to": [
+      481,
+      605
+     ]
+    },
+    {
+     "move_to": [
+      585,
+      604
+     ]
+    },
+    {
+     "move_to": [
+      674,
+      604
+     ]
+    },
+    {
+     "move_to": [
+      748,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      808,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      856,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      893,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      922,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      945,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      962,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      975,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      984,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      992,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      997,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      1001,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      1004,
+      603
+     ]
+    },
+    {
+     "move_to": [
+      1006,
+      603
+     ]
+    }
+   ],
+   "i": 37,
+   "pointer": [
+    1006,
+    603
+   ]
+  },
+  {
+   "action": {
+    "kind": "wait",
+    "seconds": 0.01
+   },
+   "error": null,
+   "events": [
+    {
+     "sleep_ms": 10
+    }
+   ],
+   "i": 38,
+   "pointer": [
+    1006,
+    603
+   ]
+  },
+  {
+   "action": {
+    "key": {
+     "chords": [
+      [
+       "ctrl",
+       "shift",
+       "t"
+      ]
+     ]
+    },
+    "kind": "key",
+    "names": [
+     "t"
+    ]
+   },
+   "error": null,
+   "events": [
+    {
+     "down": true,
+     "key": "ctrl",
+     "mods": []
+    },
+    {
+     "down": true,
+     "key": "shift",
+     "mods": [
+      "ctrl"
+     ]
+    },
+    {
+     "down": true,
+     "key": "t",
+     "mods": [
+      "ctrl",
+      "shift"
+     ]
+    },
+    {
+     "down": false,
+     "key": "t"
+    },
+    {
+     "down": false,
+     "key": "shift"
+    },
+    {
+     "down": false,
+     "key": "ctrl"
+    }
+   ],
+   "i": 39,
+   "pointer": [
+    1006,
+    603
+   ]
+  },
+  {
+   "action": {
+    "kind": "release"
+   },
+   "error": null,
+   "events": [],
+   "i": 40,
+   "pointer": [
+    1006,
+    603
+   ]
+  }
+ ]
+}

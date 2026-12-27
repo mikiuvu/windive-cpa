@@ -1,0 +1,167 @@
+{
+ "name": "probe",
+ "source": "Sources/OpenSkydive/RealtimeSessionInfo.swift probe() before batch 4",
+ "steps": [
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "tool.call",
+     "call_id": "example"
+    }
+   },
+   "response": {
+    "ok": {
+     "type": "tool.result.submit",
+     "call_id": "example",
+     "status": "failed",
+     "output": "Tool not declared by Skydive."
+    },
+    "state": {
+     "label": null,
+     "windowIndex": null
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "tool.call",
+     "call_id": "example"
+    }
+   },
+   "response": {
+    "ok": {
+     "type": "tool.result.submit",
+     "call_id": "example",
+     "status": "failed",
+     "output": "Tool not declared by Skydive."
+    },
+    "state": {
+     "label": null,
+     "windowIndex": null
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "tool.call"
+    }
+   },
+   "response": {
+    "error": "invalidIdentifier",
+    "state": {
+     "label": null,
+     "windowIndex": null
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created",
+     "session": {
+      "window_index": 4
+     }
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 4
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "computer.label.updated",
+     "label_id": "now",
+     "title": " Test "
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": "Test",
+     "windowIndex": 4
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "computer.label.updated",
+     "label_id": "old",
+     "title": ""
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": "Test",
+     "windowIndex": 4
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "computer.label.updated",
+     "label_id": "now"
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": "Test",
+     "windowIndex": 4
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.closed"
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": "Test",
+     "windowIndex": 4
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "state"
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": "Test",
+     "windowIndex": 4
+    }
+   }
+  }
+ ]
+}

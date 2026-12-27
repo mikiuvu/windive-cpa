@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../clients/windows/Session/RealtimeHistory*.cs;../../clients/windows/Session/TasksNotice.cs" />
+    <Compile Include="../../clients/windows/Storage/Ledger*.cs;../../clients/windows/Storage/Task*.cs" />
+  </ItemGroup>
+  <Import Project="../SessionCore.targets" />
+</Project>

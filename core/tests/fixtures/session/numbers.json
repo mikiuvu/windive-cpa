@@ -1,0 +1,152 @@
+{
+ "name": "numbers",
+ "source": "Client behavior specification",
+ "steps": [
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created",
+     "session": {
+      "window_index": 2.0
+     }
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 2
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created",
+     "session": {
+      "window_index": -1
+     }
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 2
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created",
+     "session": {
+      "window_index": true
+     }
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 2
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created",
+     "session": {
+      "window_index": 2.5
+     }
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 2
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created",
+     "session": {
+      "window_index": 3000000000
+     }
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 3000000000
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created"
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 3000000000
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "type": "session.created",
+     "session": {
+      "window_index": 0
+     }
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 0
+    }
+   }
+  },
+  {
+   "handle": "s",
+   "request": {
+    "op": "observe",
+    "event": {
+     "no_type": true
+    }
+   },
+   "response": {
+    "ok": null,
+    "state": {
+     "label": null,
+     "windowIndex": 0
+    }
+   }
+  }
+ ]
+}

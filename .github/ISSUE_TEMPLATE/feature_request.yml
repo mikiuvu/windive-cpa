@@ -1,0 +1,32 @@
+name: Feature request / 功能建议
+description: Suggest a change or a new capability.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Chinese are welcome. Please use fictional examples, not real session data.
+        欢迎用中文或英文说明需求。请使用虚构示例，不要上传真实会话数据。
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: What should happen instead? Mention the platform(s) it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: How the original Skydive behaves
+      description: The original macOS app is the behaviour baseline. If you know what it does here, describe it (or say it has no such feature).
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

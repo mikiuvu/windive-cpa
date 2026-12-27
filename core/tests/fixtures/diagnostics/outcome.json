@@ -1,0 +1,292 @@
+{
+ "name": "Which session ends offer a report",
+ "source": "clients/windows/Session/WindowsLatency.cs StopCause; SessionController.Stop and EffectExecutor callers on both clients; core/src/ui/copy.rs notices",
+ "steps": [
+  {
+   "handle": "none",
+   "request": {
+    "op": "outcome"
+   },
+   "response": {
+    "ok": {
+     "abnormal": false,
+     "notice": null
+    }
+   }
+  },
+  {
+   "request": {"op": "exitKind", "source": "StopButton"},
+   "response": {"ok": "appQuit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "DisplayChanged"},
+   "response": {"ok": "appQuit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "TaskFinished"},
+   "response": {"ok": "appQuit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "SessionClosed", "reason": "expired"},
+   "response": {"ok": "appQuit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "SessionClosed", "reason": "client_closed"},
+   "response": {"ok": "appQuit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "SessionClosed", "reason": "server_closed"},
+   "response": {"ok": "appQuit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "SessionClosed"},
+   "response": {"ok": "appQuit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "SessionClosed", "reason": "unknown"},
+   "response": {"ok": "unexpectedExit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "PeerFailure"},
+   "response": {"ok": "unexpectedExit"}
+  },
+  {
+   "request": {"op": "exitKind", "source": "SessionClosed", "reason": "protocol_error"},
+   "response": {"ok": "unexpectedExit"}
+  },
+  {
+   "handle": "signedOut",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"SessionError\",\"success\":false,\"interrupted\":false}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "signedOut",
+   "request": {
+    "op": "outcome",
+    "message": "Sign in to ChatGPT to continue"
+   },
+   "response": {
+    "ok": {
+     "abnormal": false,
+     "notice": null
+    }
+   }
+  },
+  {
+   "handle": "protocol",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"SessionClosed\",\"success\":false,\"interrupted\":true,\"reason\":\"protocol_error\"}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "protocol",
+   "request": {
+    "op": "outcome",
+    "message": "Skydive closed this session after a protocol error."
+   },
+   "response": {
+    "ok": {
+     "abnormal": true,
+     "notice": "会话异常结束：Skydive closed this session after a protocol error."
+    }
+   }
+  },
+  {
+   "handle": "expired",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"SessionClosed\",\"success\":false,\"interrupted\":true,\"reason\":\"expired\"}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "expired",
+   "request": {
+    "op": "outcome",
+    "message": "Skydive session expired."
+   },
+   "response": {
+    "ok": {
+     "abnormal": false,
+     "notice": null
+    }
+   }
+  },
+  {
+   "handle": "odd",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"SessionClosed\",\"success\":false,\"interrupted\":true,\"reason\":\"maintenance window\"}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "odd",
+   "request": {
+    "op": "outcome",
+    "message": null
+   },
+   "response": {
+    "ok": {
+     "abnormal": true,
+     "notice": "会话异常结束"
+    }
+   }
+  },
+  {
+   "handle": "timedOut",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"ControlError\",\"success\":false,\"interrupted\":false}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "timedOut",
+   "request": {
+    "op": "outcome",
+    "message": "Confirmation timed out."
+   },
+   "response": {
+    "ok": {
+     "abnormal": false,
+     "notice": null
+    }
+   }
+  },
+  {
+   "handle": "button",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"StopButton\",\"success\":false,\"interrupted\":true}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "button",
+   "request": {
+    "op": "outcome",
+    "message": null
+   },
+   "response": {
+    "ok": {
+     "abnormal": false,
+     "notice": null
+    }
+   }
+  },
+  {
+   "handle": "finished",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"TaskFinished\",\"success\":true,\"interrupted\":false}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "finished",
+   "request": {
+    "op": "outcome",
+    "message": null
+   },
+   "response": {
+    "ok": {
+     "abnormal": false,
+     "notice": null
+    }
+   }
+  },
+  {
+   "handle": "stalled",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"VideoStalled\",\"success\":false,\"interrupted\":false}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "stalled",
+   "request": {
+    "op": "outcome",
+    "message": "视频源停止响应。"
+   },
+   "response": {
+    "ok": {
+     "abnormal": true,
+     "notice": "会话异常结束：视频源停止响应。"
+    }
+   }
+  },
+  {
+   "handle": "renamed",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"Unplugged\",\"success\":false,\"interrupted\":false}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "renamed",
+   "request": {
+    "op": "outcome",
+    "message": ""
+   },
+   "response": {
+    "ok": {
+     "abnormal": false,
+     "notice": null
+    }
+   }
+  },
+  {
+   "handle": "server",
+   "request": {
+    "op": "record",
+    "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"ServerFailure\",\"success\":false,\"interrupted\":false,\"serverCode\":\"server_error\",\"serverType\":\"server_error\"}}"
+   },
+   "response": {
+    "ok": null
+   }
+  },
+  {
+   "handle": "server",
+   "request": {
+    "op": "outcome",
+    "message": "Skydive session error."
+   },
+   "response": {
+    "ok": {
+     "abnormal": true,
+     "notice": "会话异常结束：Skydive session error."
+    }
+   }
+  },
+  {"handle": "limited", "request": {"op": "record", "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"ServerFailure\",\"success\":false,\"interrupted\":false,\"serverCode\":\"rate_limit_exceeded\",\"serverType\":null}}"}, "response": {"ok": null}},
+  {"handle": "limited", "request": {"op": "outcome", "message": "Usage limit reached. Try again later."}, "response": {"ok": {"abnormal": false, "notice": null}}},
+  {"handle": "denied", "request": {"op": "record", "line": "{\"kind\":\"stop\",\"elapsedMs\":1,\"data\":{\"source\":\"ServerFailure\",\"success\":false,\"interrupted\":false,\"serverCode\":\"forbidden\",\"serverType\":null}}"}, "response": {"ok": null}},
+  {"handle": "denied", "request": {"op": "outcome", "message": "This account doesn’t have Skydive access"}, "response": {"ok": {"abnormal": true, "notice": "会话异常结束：This account doesn’t have Skydive access"}}}
+ ]
+}
